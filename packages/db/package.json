@@ -1,0 +1,20 @@
+{
+  "name": "@repo/db",
+  "version": "0.0.1",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "lint": "eslint . --ext .ts,.tsx"
+  },
+  "dependencies": {
+    "@repo/shared": "workspace:*",
+    "supabase-js": "^2.45.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.14",
+    "eslint": "^9.14.0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "widget",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "parrot build",
+    "build": "parrot build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --ext .ts,.tsx",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "parrot": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.14",
+    "eslint": "^9.14.0",
+    "vitest": "^2.0.0"
+  }
+}
